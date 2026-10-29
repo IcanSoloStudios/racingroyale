@@ -1,0 +1,10 @@
+title: Racing Royale
+description: An 8-player party racing game for Android by IcanSolo Studios. Race, then sabotage the track.
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+exclude: [README.md]
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title and page.url != "/" %}{{ page.title }} · {% endif %}Racing Royale by IcanSolo Studios</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<meta name="theme-color" content="#12161a">
+<link rel="icon" type="image/png" href="{{ '/assets/img/favicon.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/img/icon.png' | relative_url }}">
+<link rel="canonical" href="https://icansolostudios.github.io{{ page.url | relative_url }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Racing Royale">
+<meta property="og:title" content="{{ page.title | default: site.title }}">
+<meta property="og:description" content="{{ page.description | default: site.description }}">
+<meta property="og:image" content="https://icansolostudios.github.io{{ '/assets/img/og.jpg' | relative_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/img/icon.png' | relative_url }}" alt="" width="36" height="36">
+      <span>Racing Royale<small>by IcanSolo Studios</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>Game</a>
+      <a href="{{ '/privacy.html' | relative_url }}"{% if page.url == "/privacy.html" %} aria-current="page"{% endif %}>Privacy</a>
+      <a href="{{ '/terms.html' | relative_url }}"{% if page.url == "/terms.html" %} aria-current="page"{% endif %}>Terms</a>
+      <a href="{{ '/delete-account.html' | relative_url }}"{% if page.url == "/delete-account.html" %} aria-current="page"{% endif %}>Delete account</a>
+      <a href="mailto:racingroyale.support@gmail.com">Support</a>
+    </nav>
+  </div>
+</header>
+{% if page.kind == "doc" %}
+<div class="doc-head">
+  <div class="wrap">
+    <div class="crumb"><a href="{{ '/' | relative_url }}">Racing Royale</a> / {{ page.short | default: page.title }}</div>
+    <h1>{{ page.title }}</h1>
+    {% if page.lead %}<p style="margin:0;color:var(--dim)">{{ page.lead }}</p>{% endif %}
+    {% if page.toc %}<ul class="toc" id="toc"></ul>{% endif %}
+  </div>
+</div>
+<main class="doc">
+{{ content }}
+</main>
+{% if page.toc %}
+<script>
+  (function () {
+    var toc = document.getElementById("toc");
+    document.querySelectorAll(".doc h2[id]").forEach(function (h) {
+      var li = document.createElement("li"), a = document.createElement("a");
+      a.href = "#" + h.id; a.textContent = h.textContent.replace(/^\d+\.\s*/, "");
+      li.appendChild(a); toc.appendChild(li);
+    });
+  })();
+</script>
+{% endif %}
+{% else %}
+{{ content }}
+{% endif %}
+<footer class="site-foot">
+  <div class="wrap">
+    <div>© {{ site.time | date: "%Y" }} IcanSolo Studios · An independent game studio in India<br>
+      <a href="mailto:racingroyale.support@gmail.com">racingroyale.support@gmail.com</a></div>
+    <nav aria-label="Legal">
+      <a href="{{ '/privacy.html' | relative_url }}">Privacy policy</a>
+      <a href="{{ '/terms.html' | relative_url }}">Terms and community rules</a>
+      <a href="{{ '/delete-account.html' | relative_url }}">Delete your account</a>
+      <a href="https://icansolostudios.github.io/">IcanSolo Studios</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
