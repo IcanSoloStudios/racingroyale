@@ -9,7 +9,7 @@ permalink: /privacy.html
 # Racing Royale privacy policy
 
 
-_Last updated: 28 October 2026_
+_Last updated: 2 November 2026_
 
 This policy explains what data the mobile game **Racing Royale** uses.
 It says why we use it, who sees it, how long we keep it and your choices.
@@ -48,6 +48,7 @@ Privacy contact: racingroyale.support@gmail.com.
 |---|---|---|
 | **Install ID**: a random number the game makes on first start. It is not your phone's hardware ID or advertising ID. | Signing your phone in to your game account | Contract with you (Art. 6(1)(b)) |
 | **Game account**: account ID and sign-in sessions | Keeping your coins, items and results | Contract |
+| **Google Play Games player ID**, only if you link Google Play | Keeping your account, coins, items and purchases when you change phones | Contract |
 | **Friend code** (8 letters and numbers) | Letting friends find and add you | Contract |
 | **Nickname** you type, or one the game makes up | Showing who you are in rooms and on weekly leaderboards | Contract |
 | **Friends, friend requests, invites and online status** | Friends and room invites. Status means menu, lobby or race, and the room code. | Contract |
@@ -92,6 +93,7 @@ We do not collect your photos, files, precise location or payment details.
 - Our relay server also sees those addresses.
 - **Oracle Cloud** hosts our servers for us, as our service provider.
 - **Google Play** delivers the game to you under Google's own policy.
+- **Google Play Games** signs you in, if you link it, under Google's policy.
 - We give data to authorities only when the law requires it.
 - We do not sell data, and we do not share it for advertising.
 
@@ -106,6 +108,7 @@ If you play from another country, your data travels to India.
 |---|---|
 | Account, friend code, nickname and friends. Coins, items, results, leaderboards. | Until you delete your account |
 | Age band | Until you delete your account |
+| Google Play Games player ID | Until you delete your account |
 | Online status, invites | A few minutes, in memory only |
 | Voice | Not kept at all |
 | Fair-play scores and what phones saw | Memory: one race. Server logs: as below. |
