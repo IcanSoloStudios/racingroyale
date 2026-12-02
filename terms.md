@@ -10,7 +10,7 @@ permalink: /terms.html
 # Racing Royale terms and community rules
 
 
-_Last updated: 14 November 2026_
+_Last updated: 2 December 2026_
 
 Welcome to the grid! These terms are the deal between you and us.
 "We" means IcanSolo Studios, the maker of Racing Royale.
@@ -103,13 +103,7 @@ It also means gender, sexuality, disability and age.
 - We give you the right to use them in the game. We still own them.
 - We may change prices and rewards to keep the game fair.
 - Coins and items are deleted with your account.
-- You can buy coins and items with real money through Google Play.
-- Google Play handles payment and refunds under its own rules.
-- What you buy is cosmetic. It never makes your car faster.
-- Players under 18 cannot make real-money purchases.
-- If a purchase is refunded, we remove what it gave you.
-- Remove Ads turns off the ads between races and on the menus, for good.
-- Ads that give coins stay, and only play when you choose them.
+- This version of the game has no real-money purchases.
 
 ## 8. Our game
 

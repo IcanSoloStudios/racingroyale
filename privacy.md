@@ -10,7 +10,7 @@ permalink: /privacy.html
 # Racing Royale privacy policy
 
 
-_Last updated: 14 November 2026_
+_Last updated: 2 December 2026_
 
 This policy explains what data the mobile game **Racing Royale** uses.
 It says why we use it, who sees it, how long we keep it and your choices.
@@ -37,13 +37,8 @@ Privacy contact: racingroyale.support@gmail.com.
 - It keeps only whether you are under 18, not the date itself.
 - Players under 18 get a **safe mode** (see section 7).
 - We keep your coins, items and match results on our server.
-- The game shows **ads** from Google AdMob between races and on the menus.
-- Google uses some data to show and measure ads (see section 2).
-- Never during a race, in the lobby or when the game opens.
-- **Purchases** go through Google Play. We never see your card details.
-- **Remove Ads** turns off the ads between races and on the menus.
-- This version of the game sends **no crash reports**.
-- We **do not sell** your data.
+- This version of the game has **no ads, no purchases and no crash reports**.
+- We **do not sell** your data. We do not share it for advertising.
 - You can **delete your account** in the game at any time.
 - Go to Settings > Privacy > Delete my account.
 - Without the game, use our [account deletion page](delete-account.html).
@@ -66,8 +61,6 @@ Privacy contact: racingroyale.support@gmail.com.
 | **Fair-play data** in our server rooms (see below) | Spotting cheating | Fair play (Art. 6(1)(f)) |
 | **Player reports**: the reason, match, room, seat and the player's nickname | Moderation | Fair play, and our duty to handle complaints |
 | **Problem reports**: your text and the app version | Support and complaints | Our duty to handle complaints |
-| **Purchases**: Google's order number, the product, purchase time, refund state | Giving you what you bought. Restoring it. Handling refunds. | Contract. Tax law (Art. 6(1)(c)). |
-| **Ad data** (Google AdMob): advertising ID, app set ID, IP address, ad views and taps, diagnostics | Showing and measuring ads. Preventing ad fraud. | Your consent for personalised ads where the law needs it (Art. 6(1)(a)). Otherwise our interest in funding the game (Art. 6(1)(f)). |
 | **Server logs**: errors. Refused connections, with the IP address. Kicked players, by nickname. | Running and repairing the service, finding abuse | A working, secure service (Art. 6(1)(f)) |
 
 **Fair play.** Our room servers check that each car's moves are possible.
@@ -97,23 +90,19 @@ We do not collect your photos, files, precise location or payment details.
 - **Everyone** can see the weekly leaderboards: nickname, score, nameplate.
 - **Friends** see your online status and can invite you to rooms.
 - **A phone that hosts a room** sees the IP addresses of the players in it.
-- This happens in a Wi-Fi game, or when our servers are full.
+- **Players in a room a phone hosts** see that phone's IP address.
+- This happens in Wi-Fi games, mini game rooms, or when our servers are full.
 - Our relay server also sees those addresses.
 - **Oracle Cloud** hosts our servers for us, as our service provider.
 - **Google Play** delivers the game to you under Google's own policy.
-- **Google Play** processes purchases and payments under Google's policy.
 - **Google Play Games** signs you in, if you link it, under Google's policy.
-- **Google AdMob** collects the ad data above as an independent controller.
-- See [how Google uses data from apps](https://policies.google.com/technologies/partner-sites).
-- See also [Google's privacy policy](https://policies.google.com/privacy).
 - We give data to authorities only when the law requires it.
-- We do not sell data. Google uses ad data as described above.
+- We do not sell data, and we do not share it for advertising.
 
 ## 3. Where your data is processed
 
 Our servers are in India. Oracle Cloud runs them for us.
 If you play from another country, your data travels to India.
-Google may process ad data in the United States and other countries.
 
 ## 4. How long we keep it
 
@@ -129,8 +118,6 @@ Google may process ad data in the United States and other countries.
 | Your player reports and problem reports | Deleted automatically 12 months after you send them |
 | Server logs | Overwritten as they fill up, normally within days to a few weeks |
 | Server backups | A deleted account can stay in nightly backups for up to 7 days |
-| Purchase records | Until you delete your account. Then kept without your account for 8 years for tax and refund law, linked only to Google's order number. Then deleted automatically. |
-| Ad data | Google's own retention (see Google's privacy policy) |
 | Data on your phone | Until you delete your account, reset the game or uninstall it |
 
 ## 5. Your choices and rights
@@ -144,12 +131,6 @@ It cannot be undone.
 **Delete without the game.** Use our [deletion page](delete-account.html).
 You need the deletion request code from Settings > Privacy.
 A friend code alone is not proof, because players share friend codes.
-Lost your phone after buying something? A Google Play order number also works.
-
-**Ads.** Settings > Privacy > Privacy options (ads) changes your ad choices.
-That button shows where the law gives you that choice, like the EU and UK.
-You can reset or delete your advertising ID in Android settings.
-Remove Ads in the Shop turns off the ads between races and on the menus.
 
 **Microphone.** The mic is off until you tap it.
 Tap a player's name in the lobby to mute them.
@@ -196,14 +177,13 @@ It keeps only whether you are under 13, or under 18.
 
 - they can race bots in practice;
 - the game makes no online account for them;
-- there are no online or Wi-Fi rooms and no voice chat;
-- the game shows them no ads at all.
+- there are no online or Wi-Fi rooms and no voice chat.
 
 **Players under 18 get a safe mode:**
 
 - voice chat is push-to-talk in every room;
 - the game blocks all real-money purchases;
-- ads are never personalised.
+- if ads are ever added, they will not be personalised.
 
 Safe mode cannot be switched off later on the same account.
 Only a new account asks for the birth date again.
@@ -224,14 +204,11 @@ Where the law requires it, we will also tell the authorities.
 
 ## 9. Ads, purchases and crash reports
 
-The game shows ads from Google AdMob. Never during a race or in the lobby.
-A full-screen ad can show after a match or a practice race, when you leave.
-A small banner can show at the bottom of the menus.
-Ads that give coins only play when you tap "watch an ad".
-You can buy coins, items and Remove Ads through Google Play.
-Nothing you buy makes your car faster or helps you win.
+This version of Racing Royale shows **no ads**.
+It has **no real-money purchases**.
 It sends **no crash reports**.
-If we add crash reports, we will update this policy first.
+If we add any of these, we will update this policy first.
+We will also tell you in the game before the change applies.
 
 ## 10. Changes
 
